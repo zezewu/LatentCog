@@ -1,0 +1,5 @@
+method,mean_accuracy_pct,probe_accuracy_pct,generated_positions,latency_ms
+direct,46.2,38.5,7,238
+text_cot_rl,69.5,70.1,58,472
+latent_rl_no_probe,66.8,64.2,12,329
+latentcog,70.8,82.7,12,338

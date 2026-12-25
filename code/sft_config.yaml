@@ -1,0 +1,18 @@
+# Stage-1 Coconut latent SFT config for Qwen3.5-9B on RAVEN.
+# Paths are relative to the project root; run the trainer from there, or edit to absolute.
+model_path: models/Qwen3.5-9B-Base
+out_dir: checkpoints
+
+perception_jsonl: data/processed/perception_sft_train.jsonl
+latent_jsonl:     data/processed/latent_sft_train.jsonl
+
+lr: 1.0e-5
+batch_size: 1            # per-GPU; raise with more VRAM headroom
+grad_ckpt: true
+attn_impl: eager         # hybrid linear-attn; switch to flash_attention_2 if kernels available
+
+perc_epochs: 1           # perception-grounding warmup epochs
+stage_epochs: 1          # epochs per curriculum stage
+max_latent_stage: 3      # fold up to 3 reasoning steps into latent thoughts
+latent_per_step: 2       # <|latent|> slots per replaced reasoning step
+log_every: 10

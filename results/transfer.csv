@@ -1,0 +1,6 @@
+method,pgm_neutral,pgm_extrap,vriq_abs,mmmu,mmstar,mathvista
+direct,48.9,28.7,42.6,78.4,79.7,85.7
+latent_rl_no_probe,64.7,38.2,51.8,77.6,78.9,84.8
+random_frozen_probe,50.3,29.5,43.8,76.9,78.2,84.1
+text_cot_rl_replay5,67.4,41.1,53.7,77.9,79.1,85.1
+latentcog_replay5,68.9,42.6,55.3,78.0,79.2,85.2

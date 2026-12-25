@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the conference paper when discussing LatentCog."
+title: "LatentCog"
+authors:
+  - family-names: Wu
+    given-names: Haoze
+  - family-names: Ruan
+    given-names: Yuzhen
+preferred-citation:
+  type: conference-paper
+  title: "Perception-Grounded Latent Reasoning for Visual Abstract Problems"
+  authors:
+    - family-names: Wu
+      given-names: Haoze
+    - family-names: Ruan
+      given-names: Yuzhen
+  year: 2026
+  collection-title: "2026 2nd International Conference on Image, Signal Processing and Machine Learning (ISPML)"
+  doi: "10.1109/ISPML71546.2026.11782546"
+  start: 398
+  end: 401

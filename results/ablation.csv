@@ -1,0 +1,5 @@
+method,mean_accuracy_pct,probe_accuracy_pct,pgm_extrap,latency_ms
+curriculum,57.4,48.9,31.7,326
+grounding_curriculum,63.5,71.8,36.9,331
+latent_rl_no_probe,66.8,64.2,38.2,329
+latentcog,70.8,82.7,42.6,338
